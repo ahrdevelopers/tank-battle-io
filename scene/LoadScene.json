@@ -1,0 +1,119 @@
+{
+    "type": "Scene",
+    "props": {
+        "y": 0,
+        "x": 0,
+        "width": 1280,
+        "runtime": "load/LoadUI.ts",
+        "name": "LoadScene",
+        "height": 720
+    },
+    "compId": 2,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "var": "background",
+                "skin": "load/bg.png",
+                "name": "bg",
+                "height": 720
+            },
+            "compId": 3
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "width": 1280,
+                "var": "contentbg",
+                "name": "contentbg",
+                "height": 720,
+                "centerX": 0
+            },
+            "compId": 4,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 79,
+                        "centerX": 0,
+                        "skin": "load/ohayo_logo.png",
+                        "name": "game_logo"
+                    },
+                    "compId": 5
+                },
+                {
+                    "type": "ProgressBar",
+                    "props": {
+                        "y": 409,
+                        "centerX": 0,
+                        "width": 480,
+                        "var": "progressBar",
+                        "skin": "load/progressbar.png",
+                        "sizeGrid": "0,60,0,60",
+                        "name": "progressBar",
+                        "height": 38
+                    },
+                    "compId": 8
+                },
+                {
+                    "type": "ProgressBar",
+                    "props": {
+                        "y": 460,
+                        "centerX": 0,
+                        "width": 480,
+                        "var": "subprogressBar",
+                        "skin": "load/sub_progressbar.png",
+                        "sizeGrid": "0,60,0,60",
+                        "name": "subprogressBar",
+                        "height": 38
+                    },
+                    "compId": 13
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "width": 500,
+                        "var": "tipsLabel",
+                        "text": "Loading...",
+                        "scaleY": 0.85,
+                        "scaleX": 0.85,
+                        "name": "tips_label",
+                        "fontSize": 25,
+                        "color": "#ffffff",
+                        "centerX": 6,
+                        "bottom": 192,
+                        "align": "center"
+                    },
+                    "compId": 10
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "centerX": 0,
+                        "width": 500,
+                        "var": "progressBarLabel",
+                        "text": "1%",
+                        "name": "progressBarLabel",
+                        "fontSize": 22,
+                        "color": "#ffffff",
+                        "bottom": 277,
+                        "align": "center"
+                    },
+                    "compId": 9
+                }
+            ]
+        }
+    ],
+    "loadList": [
+        "load/bg.png",
+        "load/game_logo.png",
+        "load/ohayo_logo.png",
+        "load/progressbar.png",
+        "load/sub_progressbar.png"
+    ],
+    "loadList3D": []
+}

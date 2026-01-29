@@ -1,0 +1,48 @@
+{
+    "type": "Sprite",
+    "props": {
+        "y": 0,
+        "centerX": 0,
+        "width": 194,
+        "texture": "resources/lobby/bullet/bullet_bg.png",
+        "name": "TankTitle",
+        "height": 67
+    },
+    "compId": 1810,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "y": 10,
+                "x": 7,
+                "skin": "resources/lobby/bullet/1.png",
+                "name": "bullet_icon"
+            },
+            "compId": 1811
+        },
+        {
+            "type": "Label",
+            "props": {
+                "y": 20,
+                "x": 63,
+                "width": 126,
+                "text": "",
+                "strokeColor": "#000000",
+                "stroke": 2,
+                "name": "name_label",
+                "leading": 5,
+                "height": 32,
+                "fontSize": 23,
+                "font": "Arial",
+                "color": "#FFFFFF",
+                "align": "center"
+            },
+            "compId": 1812
+        }
+    ],
+    "loadList": [
+        "resources/lobby/bullet/bullet_bg.png",
+        "resources/lobby/bullet/1.png"
+    ],
+    "loadList3D": []
+}

@@ -1,0 +1,623 @@
+{
+    "type": "Scene",
+    "props": {
+        "y": 0,
+        "x": 0,
+        "width": 1280,
+        "runtime": "game/GameUI.ts",
+        "positionVariance_0": 100,
+        "name": "GameScene",
+        "maxPartices": 100,
+        "height": 720
+    },
+    "compId": 1,
+    "child": [
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "texture": "resources/game/game_bg.png",
+                "name": "bg",
+                "height": 720
+            },
+            "compId": 660
+        },
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "var": "centerNode",
+                "name": "centerNode",
+                "height": 720
+            },
+            "compId": 69,
+            "child": [
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 559,
+                        "x": 1128,
+                        "width": 178,
+                        "var": "attackPad",
+                        "stateNum": 1,
+                        "skin": "resources/game/gamepad.png",
+                        "pivotY": 89,
+                        "pivotX": 89,
+                        "name": "attackpad",
+                        "height": 178
+                    },
+                    "compId": 696
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 559,
+                        "x": 1128,
+                        "var": "btnAttack",
+                        "stateNum": 2,
+                        "skin": "resources/game/icon_attack.png",
+                        "name": "btn_attack",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 686
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 429,
+                        "x": 1100,
+                        "texture": "resources/game/bullet_bg.png",
+                        "name": "bullet_bg"
+                    },
+                    "compId": 698
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 424,
+                        "x": 958,
+                        "width": 92,
+                        "var": "skill_bg",
+                        "stateNum": 1,
+                        "skin": "resources/game/skill_bg.png",
+                        "runtime": "game/SkillButton.ts",
+                        "name": "skill_bg",
+                        "height": 92
+                    },
+                    "compId": 709,
+                    "child": [
+                        {
+                            "type": "Sprite",
+                            "props": {
+                                "y": 3,
+                                "x": 3,
+                                "width": 86,
+                                "texture": "resources/game/skill_cover.png",
+                                "name": "skill_cover",
+                                "height": 86
+                            },
+                            "compId": 710
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 10,
+                                "x": 10,
+                                "width": 72,
+                                "skin": "resources/game/skill_2101.png",
+                                "name": "skill_icon",
+                                "height": 72
+                            },
+                            "compId": 711
+                        }
+                    ]
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 438,
+                        "width": 35,
+                        "var": "leftBulletLabel",
+                        "valign": "middle",
+                        "text": "01",
+                        "scaleY": 0.7,
+                        "scaleX": 0.7,
+                        "name": "leftBulletLabel",
+                        "height": 30,
+                        "fontSize": 22,
+                        "color": "#FFFFFF",
+                        "centerX": 494,
+                        "align": "center"
+                    },
+                    "compId": 699
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 0,
+                "width": 1279,
+                "var": "topNode",
+                "name": "topNode",
+                "height": 163,
+                "centerX": 0
+            },
+            "compId": 22,
+            "child": [
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 35,
+                        "width": 130,
+                        "var": "timeLabel",
+                        "valign": "middle",
+                        "text": "00:00",
+                        "name": "timeLabel",
+                        "height": 30,
+                        "fontSize": 26,
+                        "color": "#FFFFFF",
+                        "centerX": 30,
+                        "align": "center"
+                    },
+                    "compId": 136
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 100,
+                        "x": 483,
+                        "visible": false,
+                        "var": "tipsBg",
+                        "texture": "resources/game/tis_bg.png",
+                        "name": "tips_bg"
+                    },
+                    "compId": 702,
+                    "child": [
+                        {
+                            "type": "Sprite",
+                            "props": {
+                                "y": 10,
+                                "x": 18,
+                                "texture": "resources/game/kill_source_bg.png",
+                                "name": "source_bg"
+                            },
+                            "compId": 703
+                        },
+                        {
+                            "type": "Sprite",
+                            "props": {
+                                "y": 10,
+                                "x": 298,
+                                "texture": "resources/game/kill_target_bg.png",
+                                "name": "target_bg"
+                            },
+                            "compId": 704
+                        },
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 40,
+                                "x": 120,
+                                "name": "lbl_kill",
+                                "text": "Destroyed",
+                                "font":"Arial",
+                                "fontSize": 28,
+                                "bold":true,
+                                "color": "#ffffff",
+                                "strokeColor":"#5588ff",
+                                "stroke":2
+                            },
+                            "compId": 705
+                        },
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 14,
+                                "x": 88,
+                                "width": 180,
+                                "var": "nicknameLabel",
+                                "text": "",
+                                "styleSkin": "resources/game/lbl_kill.png",
+                                "overflow": "hidden",
+                                "name": "nickname_label",
+                                "height": 26,
+                                "fontSize": 25,
+                                "color": "#FFFFFF"
+                            },
+                            "compId": 706
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 14,
+                                "x": 22,
+                                "width": 52,
+                                "var": "sourceAvatar",
+                                "skin": "resources/common/white.png",
+                                "name": "source_avatar",
+                                "height": 52
+                            },
+                            "compId": 707
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 14,
+                                "x": 302,
+                                "width": 52,
+                                "var": "targetAvatar",
+                                "skin": "resources/common/white.png",
+                                "name": "target_avatar",
+                                "height": 52
+                            },
+                            "compId": 708
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "x": 1050,
+                "width": 230,
+                "var": "miniMap",
+                "top": 0,
+                "right": 0,
+                "name": "mini_map",
+                "height": 230
+            },
+            "compId": 688,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "top": 0,
+                        "skin": "resources/common/black.png",
+                        "right": 0,
+                        "name": "bg",
+                        "left": 0,
+                        "bottom": 0,
+                        "alpha": 0.5
+                    },
+                    "compId": 689
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 451,
+                "x": 329,
+                "width": 720,
+                "var": "bottomNode",
+                "name": "bottomNode",
+                "height": 220
+            },
+            "compId": 187
+        },
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 518,
+                "x": 201,
+                "width": 178,
+                "var": "gamepad",
+                "texture": "resources/game/gamepad.png",
+                "pivotY": 89,
+                "pivotX": 89,
+                "name": "gamepad",
+                "height": 178
+            },
+            "compId": 183,
+            "child": [
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 89,
+                        "x": 89,
+                        "width": 112,
+                        "var": "gamepadControl",
+                        "texture": "resources/game/gamepad_control.png",
+                        "pivotY": 56,
+                        "pivotX": 56,
+                        "name": "gamepad_control",
+                        "height": 112
+                    },
+                    "compId": 184
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "var": "matchNode",
+                "runtime": "game/MatchNode.ts",
+                "name": "MatchNode",
+                "height": 720
+            },
+            "compId": 137,
+            "child": [
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 0,
+                        "x": 0,
+                        "width": 1280,
+                        "texture": "resources/common/bg.png",
+                        "name": "bg",
+                        "height": 720
+                    },
+                    "compId": 690
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "top": 0,
+                        "skin": "resources/common/watermark.png",
+                        "sizeGrid": "0,0,0,0,1",
+                        "right": 0,
+                        "name": "watermark",
+                        "left": 0,
+                        "bottom": 0
+                    },
+                    "compId": 691
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "width": 1280,
+                        "name": "content",
+                        "height": 720,
+                        "centerY": 0,
+                        "centerX": 0
+                    },
+                    "compId": 139,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 95,
+                                "centerX": 0,
+                                "skin": "resources/match/title_match.png",
+                                "name": "title"
+                            },
+                            "compId": 692
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 199,
+                                "centerX": 0,
+                                "width": 934,
+                                "skin": "resources/match/user_bg.png",
+                                "sizeGrid": "27,22,39,28",
+                                "name": "user_bg",
+                                "height": 214
+                            },
+                            "compId": 693
+                        },
+                        {
+                            "type": "ProgressBar",
+                            "props": {
+                                "y": 469,
+                                "centerX": 0,
+                                "width": 480,
+                                "skin": "resources/match/progressbar.png",
+                                "sizeGrid": "0,60,0,60",
+                                "name": "progressBar",
+                                "height": 38
+                            },
+                            "compId": 694
+                        },
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 475,
+                                "centerX": 0,
+                                "width": 200,
+                                "text": "label",
+                                "name": "progress_label",
+                                "height": 30,
+                                "fontSize": 25,
+                                "color": "#FFFFFF",
+                                "align": "center"
+                            },
+                            "compId": 695
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "var": "revive",
+                "runtime": "game/Revive.ts",
+                "name": "Revive",
+                "height": 720
+            },
+            "compId": 588,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 0,
+                        "x": 0,
+                        "width": 1280,
+                        "skin": "resources/common/black.png",
+                        "sizeGrid": "2,2,2,2",
+                        "name": "bg",
+                        "height": 720,
+                        "alpha": 0.85
+                    },
+                    "compId": 596
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "y": 0,
+                        "centerX": 0,
+                        "width": 1279,
+                        "name": "content",
+                        "height": 721
+                    },
+                    "compId": 701,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 71,
+                                "skin": "resources/game/title_revive.png",
+                                "name": "title",
+                                "centerX": 0
+                            },
+                            "compId": 700
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 164,
+                                "centerX": 0,
+                                "width": 164,
+                                "skin": "resources/game/revive_circle_bg.png",
+                                "name": "circle_bg",
+                                "height": 164
+                            },
+                            "compId": 591
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 168,
+                                "centerX": 0,
+                                "width": 156,
+                                "skin": "resources/game/revive_circle.png",
+                                "name": "circle",
+                                "height": 155
+                            },
+                            "compId": 592
+                        },
+                        {
+                            "type": "Button",
+                            "props": {
+                                "y": 413,
+                                "centerX": 0,
+                                "stateNum": 1,
+                                "skin": "resources/game/btn_revive.png",
+                                "name": "btn_revive",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5
+                            },
+                            "compId": 589,
+                            "child": [
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "y": 51,
+                                        "x": 36,
+                                        "skin": "resources/game/icon_video.png",
+                                        "name": "icon",
+                                        "anchorY": 0.5,
+                                        "anchorX": 0.5
+                                    },
+                                    "compId": 712
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Button",
+                            "props": {
+                                "y": 520,
+                                "centerX": 0,
+                                "stateNum": 1,
+                                "name": "btn_continue",
+                                "anchorY": 1,
+                                "anchorX": 0.5,
+                                "width":300,
+                                "height":50
+                            },
+                            "child":[
+                                {
+                                    "type": "Label",
+                                    "props": {
+                                        "stateNum": 1,
+                                        "text": "Cancel",
+                                        "font":"Arial",
+                                        "fontSize": 24,
+                                        "bold":true,
+                                        "underline": true,                                
+                                        "color": "#ffffff",
+                                        "strokeColor":"#000000",
+                                        "stroke":3,
+                                        "centerX":0
+                                    }
+                                }
+                            ],
+                            "compId": 590
+                        },
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 242,
+                                "centerX": 0,
+                                "width": 120,
+                                "valign": "top",
+                                "text": "10",
+                                "name": "label_time",
+                                "height": 100,
+                                "fontSize": 108,
+                                "color": "#FFFFFF",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5,
+                                "align": "center"
+                            },
+                            "compId": 595
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "loadList": [
+        "resources/game/game_bg.png",
+        "resources/game/gamepad.png",
+        "resources/game/icon_attack.png",
+        "resources/game/bullet_bg.png",
+        "resources/game/skill_bg.png",
+        "resources/game/skill_cover.png",
+        "resources/game/skill_2101.png",
+        "resources/game/tis_bg.png",
+        "resources/game/kill_source_bg.png",
+        "resources/game/kill_target_bg.png",
+        "resources/game/lbl_kill.png",
+        "resources/common/white.png",
+        "resources/common/black.png",
+        "resources/game/gamepad_control.png",
+        "resources/common/bg.png",
+        "resources/common/watermark.png",
+        "resources/match/title_match.png",
+        "resources/match/user_bg.png",
+        "resources/match/progressbar.png",
+        "resources/game/title_revive.png",
+        "resources/game/revive_circle_bg.png",
+        "resources/game/revive_circle.png",
+        "resources/game/btn_revive.png",
+        "resources/game/icon_video.png",
+        "resources/game/btn_revive_continue_lbl.png"
+    ],
+    "loadList3D": []
+}

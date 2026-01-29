@@ -1,0 +1,734 @@
+{
+    "type": "View",
+    "props": {
+        "y": 0,
+        "x": 0,
+        "width": 1280,
+        "name": "LobbyNode",
+        "height": 720
+    },
+    "compId": 534,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "texture": "resources/common/bg.png",
+                "name": "bg",
+                "height": 720
+            },
+            "compId": 1769
+        },
+        {
+            "type": "Image",
+            "props": {
+                "width": 1280,
+                "skin": "resources/common/watermark.png",
+                "sizeGrid": "0,0,0,0,1",
+                "name": "watermark",
+                "height": 720
+            },
+            "compId": 1770
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "name": "content",
+                "height": 720
+            },
+            "compId": 1771,
+            "child": [
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 1,
+                        "x": 171,
+                        "texture": "resources/lobby/duan_flag.png",
+                        "name": "duan_flag"
+                    },
+                    "compId": 1796,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 40,
+                                "x": 170.5,
+                                "skin": "resources/lobby/star_empty.png",
+                                "name": "star1"
+                            },
+                            "compId": 1797
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 40,
+                                "x": 212,
+                                "skin": "resources/lobby/star_empty.png",
+                                "name": "star2"
+                            },
+                            "compId": 1800
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 40,
+                                "x": 251,
+                                "skin": "resources/lobby/star_empty.png",
+                                "name": "star3"
+                            },
+                            "compId": 1801
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 0,
+                                "x": 39.5,
+                                "width": 130,
+                                "skin": "resources/gameover/duan/01.png",
+                                "name": "icon_duan",
+                                "height": 98
+                            },
+                            "compId": 1807
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 19,
+                                "x": 171,
+                                "width": 110,
+                                "skin": "resources/gameover/duan/1.png",
+                                "visible":false,
+                                "name": "duan_label",
+                                "height": 30
+                            },
+                            "compId": 1808
+                        }
+                    ]
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 36,
+                        "x": 52,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_signin.png",
+                        "name": "btn_signin"
+                    },
+                    "child":[
+                        {
+                            "type": "Label",
+                            "props": {
+                                "stateNum": 1,
+                                "text": "Sign-in",
+                                "font":"Arial",
+                                "fontSize": 24,
+                                "bold":true,
+                                "bgColor":"#363c4f",
+                                "color": "#ffffff",
+                                "strokeColor":"#000000",
+                                "stroke":5,
+                                "bottom": 7,
+                                "centerX": 0
+                            }
+                        }
+                    ],
+                    "compId": 1809
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "stateNum": 1,                        
+                        "skin": "load/ohayo_logo.png",
+                        "name": "ohayoLogo",
+                        "width":64,
+                        "height":64,
+                        "x": 70,
+                        "y": 120
+                    }
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 602,
+                        "x": 146,
+                        "width": 224,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_start.png",
+                        "name": "btn_start",
+                        "labelSize": 23,
+                        "height": 102
+                    },
+                    "child":[
+                        {
+                            "type": "Label",
+                            "props": {
+                                "stateNum": 1,
+                                "text": " START ",
+                                "fontSize": 40,
+                                "bgColor":"#efbf42",
+                                "font":"Arial",                                
+                                "bold":true,
+                                "color": "#ffffff",
+                                "strokeColor":"#f4a139",
+                                "stroke":5,
+                                "centerY": 0,
+                                "centerX": 0
+                            }
+                        }
+                    ],
+                    "compId": 1766
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 602,
+                        "x": 648,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_tank.png",
+                        "name": "btn_uav"
+                    },
+                    "child":[
+                        {
+                            "type": "Label",
+                            "props": {
+                                "stateNum": 1,
+                                "text": "    TANK    ",
+                                "font":"Arial",                                
+                                "fontSize": 28,
+                                "bgColor":"#4191ee",
+                                "bold":true,
+                                "color": "#ffffff",
+                                "strokeColor":"#000000",
+                                "stroke":5,
+                                "bottom": 15,
+                                "centerX": 0
+                            }
+                        }
+                    ],
+                    "compId": 1772
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 602,
+                        "x": 824,
+                        "width": 224,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_buy.png",
+                        "name": "btn_buy",
+                        "height": 102
+                    },
+                    "compId": 1774,
+                    "child": [
+                        {
+                            "type": "Sprite",
+                            "props": {
+                                "y": 19,
+                                "x": 138,
+                                "texture": "resources/lobby/icon_gold.png",
+                                "name": "icon_gold"
+                            },
+                            "compId": 1782
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 12,
+                                "x": 11,
+                                "width": 115,
+                                "skin": "resources/lobby/tank/1.png",
+                                "scaleY": 0.8,
+                                "scaleX": 0.8,
+                                "name": "icon_tank",
+                                "height": 89
+                            },
+                            "compId": 1780
+                        },
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 57.5,
+                                "x": 112,
+                                "width": 88,
+                                "text": "label",
+                                "name": "price_label",
+                                "height": 25,
+                                "fontSize": 25,
+                                "color": "#FFFFFF",
+                                "align": "center"
+                            },
+                            "compId": 1781
+                        }
+                    ]
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 602,
+                        "x": 1068,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_shop.png",
+                        "name": "btn_shop"
+                    },
+                    "child":[
+                        {
+                            "type": "Label",
+                            "props": {
+                                "stateNum": 1,
+                                "text": "    SHOP    ",
+                                "scaleY":1.2,
+                                "font":"Arial",
+                                "fontSize": 24,
+                                "bold":true,
+                                "bgColor":"#4191ee",
+                                "color": "#ffffff",
+                                "strokeColor":"#000000",
+                                "stroke":5,
+                                "bottom": 15,
+                                "centerX": 0
+                            }
+                        }
+                    ],
+                    "compId": 1773
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 116,
+                        "x": 600,
+                        "width": 630,
+                        "runtime": "lobby/MergeNode.ts",
+                        "name": "MergeNode",
+                        "height": 466
+                    },
+                    "compId": 1767
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 449,
+                        "x": 1206,
+                        "width": 74,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_moregame.png",
+                        "name": "btn_moregame",
+                        "height": 88
+                    },
+                    "compId": 1827,
+                    "child": [
+                        {
+                            "type": "Sprite",
+                            "props": {
+                                "y": -9,
+                                "x": -7,
+                                "texture": "resources/lobby/red_tips.png",
+                                "name": "red_tips"
+                            },
+                            "compId": 1828
+                        }
+                    ]
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 223,
+                        "x": 104,
+                        "width": 140,
+                        "presetID": 1,
+                        "name": "AdSprite",
+                        "height": 140,
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 1829,
+                    "child": [
+                        {
+                            "type": "Script",
+                            "props": {
+                                "type": 3,
+                                "presetID": 2,
+                                "runtime": "tcwad/AdSprite.ts"
+                            },
+                            "compId": 1830
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 16,
+                "x": 768,
+                "width": 170,
+                "skin": "resources/lobby/gold_bg.png",
+                "sizeGrid": "0,38,0,62",
+                "name": "gold_bg",
+                "height": 54
+            },
+            "compId": 1768,
+            "child": [
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 13,
+                        "x": 143,
+                        "texture": "resources/lobby/add_btn.png",
+                        "name": "add_btn"
+                    },
+                    "compId": 1776
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 27,
+                        "x": 94,
+                        "width": 88,
+                        "text": "label",
+                        "name": "gold_label",
+                        "height": 25,
+                        "fontSize": 25,
+                        "color": "#FFFFFF",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5,
+                        "align": "center"
+                    },
+                    "compId": 1778
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 16,
+                "x": 969,
+                "width": 159,
+                "skin": "resources/lobby/gem_bg.png",
+                "sizeGrid": "0,38,0,62",
+                "name": "gem_bg",
+                "height": 54
+            },
+            "compId": 1775,
+            "child": [
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 13,
+                        "x": 132,
+                        "texture": "resources/lobby/add_btn.png",
+                        "name": "add_btn"
+                    },
+                    "compId": 1777
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 30,
+                        "x": 94,
+                        "width": 88,
+                        "text": "label",
+                        "name": "gem_label",
+                        "height": 30,
+                        "fontSize": 25,
+                        "color": "#FFFFFF",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5,
+                        "align": "center"
+                    },
+                    "compId": 1779
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "props": {
+                "top": 0,
+                "right": 0,
+                "name": "TankShop",
+                "left": 0,
+                "bottom": 0
+            },
+            "compId": 1786,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 0,
+                        "x": 0,
+                        "width": 1280,
+                        "skin": "resources/common/black.png",
+                        "name": "bg",
+                        "height": 720,
+                        "alpha": 0.8
+                    },
+                    "compId": 1769
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "skin": "resources/lobby/tank_shop_bg.png",
+                        "sizeGrid": "38,16,33,25",
+                        "right": 0,
+                        "name": "bg",
+                        "left": 0,
+                        "height": 157,
+                        "bottom": 0
+                    },
+                    "compId": 1795
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "visible": false,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_arrow_left.png",
+                        "name": "btn_arrow_left",
+                        "centerX": -600,
+                        "bottom": 57
+                    },
+                    "compId": 1804
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 0,
+                        "visible": false,
+                        "stateNum": 1,
+                        "skin": "resources/lobby/btn_arrow_right.png",
+                        "name": "btn_arrow_right",
+                        "centerX": 600,
+                        "bottom": 57
+                    },
+                    "compId": 1805
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "skin": "resources/lobby/tank_shop_line.png",
+                        "name": "line1",
+                        "height": 130,
+                        "centerX": -570,
+                        "bottom": 15
+                    },
+                    "compId": 1802
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "skin": "resources/lobby/tank_shop_line.png",
+                        "name": "line2",
+                        "height": 130,
+                        "centerX": 570,
+                        "bottom": 15
+                    },
+                    "compId": 1803
+                },
+                {
+                    "type": "List",
+                    "props": {
+                        "width": 1120,
+                        "spaceX": 15,
+                        "repeatY": 1,
+                        "repeatX": 10,
+                        "name": "ListView",
+                        "height": 150,
+                        "centerX": 0,
+                        "bottom": 0
+                    },
+                    "compId": 1783,
+                    "child": [
+                        {
+                            "type": "Box",
+                            "props": {
+                                "width": 120,
+                                "runtime": "lobby/TankShopItem.ts",
+                                "name": "render",
+                                "height": 142
+                            },
+                            "compId": 1784,
+                            "child": [
+                                {
+                                    "type": "Sprite",
+                                    "props": {
+                                        "y": 0,
+                                        "x": 0,
+                                        "texture": "resources/lobby/tank_itembg.png",
+                                        "name": "item_bg"
+                                    },
+                                    "compId": 1785
+                                },
+                                {
+                                    "type": "Image",
+                                    "props": {
+                                        "y": 7,
+                                        "x": 2,
+                                        "width": 115,
+                                        "skin": "resources/lobby/tank/1.png",
+                                        "name": "icon_tank",
+                                        "height": 91
+                                    },
+                                    "compId": 1793
+                                },
+                                {
+                                    "type": "Label",
+                                    "props": {
+                                        "y": 4,
+                                        "x": 86,
+                                        "width": 30,
+                                        "text": "10",
+                                        "name": "level_label",
+                                        "height": 23,
+                                        "fontSize": 22,
+                                        "color": "#FFFFFF",
+                                        "align": "center"
+                                    },
+                                    "compId": 1794
+                                },
+                                {
+                                    "type": "Sprite",
+                                    "props": {
+                                        "y": 2,
+                                        "x": 2,
+                                        "texture": "resources/lobby/tank_item_lock.png",
+                                        "name": "lock_bg"
+                                    },
+                                    "compId": 1787
+                                },
+                                {
+                                    "type": "Sprite",
+                                    "props": {
+                                        "y": 19,
+                                        "x": 39,
+                                        "texture": "resources/lobby/icon_lock.png",
+                                        "name": "icon_lock"
+                                    },
+                                    "compId": 1788
+                                },
+                                {
+                                    "type": "Sprite",
+                                    "props": {
+                                        "y": 110,
+                                        "x": 10,
+                                        "width": 22,
+                                        "texture": "resources/lobby/icon_gold.png",
+                                        "name": "icon_gold",
+                                        "height": 24
+                                    },
+                                    "compId": 1789
+                                },
+                                {
+                                    "type": "Label",
+                                    "props": {
+                                        "y": 77,
+                                        "x": 5,
+                                        "width": 122,
+                                        "text": "label",
+                                        "scaleY": 0.9,
+                                        "scaleX": 0.9,
+                                        "name": "lock_label",
+                                        "height": 23,
+                                        "fontSize": 22,
+                                        "color": "#FFFFFF",
+                                        "align": "center"
+                                    },
+                                    "compId": 1791
+                                },
+                                {
+                                    "type": "Label",
+                                    "props": {
+                                        "y": 113,
+                                        "x": 39,
+                                        "width": 81,
+                                        "text": "label",
+                                        "scaleY": 0.9,
+                                        "scaleX": 0.9,
+                                        "name": "gold_label",
+                                        "height": 23,
+                                        "fontSize": 22,
+                                        "color": "#FFFFFF",
+                                        "align": "center"
+                                    },
+                                    "compId": 1790
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "Script",
+                    "props": {
+                        "listView": "@node:1783",
+                        "runtime": "lobby/TankShop.ts"
+                    },
+                    "compId": 1792
+                }
+            ]
+        },
+        {
+            "type": "Script",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "top": "@node:625",
+                "tankTitlePrefab": "@Prefab:prefab/TankTitle.prefab",
+                "tankShop": "@node:534",
+                "tabBar": "@node:625",
+                "priceLabel": "@node:1781",
+                "nameLabel": "@node:1812",
+                "mergeNode": "@node:1767",
+                "lobbyGame": "@node:1767",
+                "iconTank": "@node:1780",
+                "head": "@node:647",
+                "goldLabel": "@node:1778",
+                "gemLabel": "@node:1779",
+                "gameNode": "@node:1767",
+                "duanNameLabel": "@node:1808",
+                "duanLabel": "@node:1808",
+                "duanIcon": "@node:1807",
+                "duanBg": "@node:1796",
+                "bulletIcon": "@node:1811",
+                "btnUAV": "@node:1772",
+                "btnStart": "@node:1766",
+                "btnSignin": "@node:1809",
+                "btnShop": "@node:1773",
+                "btnBuy": "@node:1774",
+                "runtime": "lobby/LobbyNode.ts"
+            },
+            "compId": 623
+        }
+    ],
+    "loadList": [
+        "resources/common/bg.png",
+        "resources/common/watermark.png",
+        "resources/lobby/duan_flag.png",
+        "resources/lobby/star_empty.png",
+        "resources/gameover/duan/01.png",
+        "resources/gameover/duan/1.png",
+        "resources/lobby/btn_signin.png",
+        "resources/lobby/btn_start.png",
+        "resources/lobby/btn_tank.png",
+        "resources/lobby/btn_buy.png",
+        "resources/lobby/icon_gold.png",
+        "resources/lobby/tank/1.png",
+        "resources/lobby/btn_shop.png",
+        "resources/lobby/btn_moregame.png",
+        "resources/lobby/red_tips.png",
+        "resources/lobby/gold_bg.png",
+        "resources/lobby/add_btn.png",
+        "resources/lobby/gem_bg.png",
+        "resources/lobby/tank_shop_bg.png",
+        "resources/lobby/btn_arrow_left.png",
+        "resources/lobby/btn_arrow_right.png",
+        "resources/lobby/tank_shop_line.png",
+        "resources/lobby/tank_itembg.png",
+        "resources/lobby/tank_item_lock.png",
+        "resources/lobby/icon_lock.png",
+        "prefab/TankTitle.prefab"
+    ],
+    "loadList3D": []
+}

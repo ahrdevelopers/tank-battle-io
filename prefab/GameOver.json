@@ -1,0 +1,468 @@
+{
+    "type": "View",
+    "props": {
+        "y": 0,
+        "x": 0,
+        "width": 1280,
+        "visible": false,
+        "var": "gameOver",
+        "name": "GameOver",
+        "height": 720
+    },
+    "compId": 23,
+    "child": [
+        {
+            "type": "Sprite",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "width": 1280,
+                "texture": "resources/common/bg.png",
+                "name": "bg",
+                "height": 720
+            },
+            "compId": 723
+        },
+        {
+            "type": "Image",
+            "props": {
+                "top": 0,
+                "skin": "resources/common/watermark.png",
+                "sizeGrid": "0,0,0,0,1",
+                "right": 0,
+                "name": "watermark",
+                "left": 0,
+                "bottom": 0
+            },
+            "compId": 724
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 157,
+                "skin": "resources/gameover/bg.png",
+                "sizeGrid": "28,33,36,36",
+                "right": 0,
+                "name": "center_bg",
+                "left": 0,
+                "height": 454
+            },
+            "compId": 725
+        },
+        {
+            "type": "Image",
+            "props": {
+                "width": 1279,
+                "name": "content",
+                "height": 721,
+                "centerY": 0,
+                "centerX": 0
+            },
+            "compId": 727,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 157,
+                        "x": 0,
+                        "visible": false,
+                        "skin": "resources/gameover/bg.png",
+                        "sizeGrid": "28,33,36,36",
+                        "right": 0,
+                        "name": "center_bg",
+                        "left": 0,
+                        "height": 454
+                    },
+                    "compId": 738
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 68,
+                        "x": 496.5,
+                        "texture": "resources/gameover/title_over.png",
+                        "name": "title"
+                    },
+                    "compId": 726
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 378.5,
+                        "x": 257,
+                        "skin": "resources/gameover/star_empty.png",
+                        "name": "star1"
+                    },
+                    "compId": 728
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 377,
+                        "x": 317,
+                        "skin": "resources/gameover/star_empty.png",
+                        "name": "star2"
+                    },
+                    "compId": 733
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 377,
+                        "x": 377,
+                        "skin": "resources/gameover/star_empty.png",
+                        "name": "star3"
+                    },
+                    "compId": 734
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 207,
+                        "x": 567,
+                        "width": 430,
+                        "skin": "resources/gameover/rank_bg.png",
+                        "sizeGrid": "0,30,0,30",
+                        "name": "rank_item1",
+                        "height": 66
+                    },
+                    "compId": 735
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 294,
+                        "x": 567,
+                        "width": 430,
+                        "visible":false,
+                        "skin": "resources/gameover/reward_bg.png",
+                        "sizeGrid": "0,30,0,30",
+                        "name": "next_reward_item2",
+                        "height": 66
+                    },
+                    "compId": 736
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 307,
+                        "x": 583,
+                        "visible":false,
+                        "texture": "resources/gameover/lbl_next_duan.png",
+                        "name": "next_duan"
+                    },
+                    "compId": 742
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 307,
+                        "x": 809,
+                        "visible":false,
+                        "texture": "resources/gameover/lbl_next_reward.png",
+                        "name": "lbl_next_reward"
+                    },
+                    "compId": 748
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 307,
+                        "x": 882,
+                        "visible":false,
+                        "texture": "resources/gameover/icon_gem.png",
+                        "name": "icon_gem"
+                    },
+                    "compId": 749
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 373.5,
+                        "x": 567,
+                        "width": 430,
+                        "skin": "resources/gameover/reward_bg.png",
+                        "sizeGrid": "0,30,0,30",
+                        "name": "reward_item3",
+                        "height": 66
+                    },
+                    "compId": 737
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 392.5,
+                        "x": 583,
+                        "texture": "resources/gameover/lbl_reward.png",
+                        "name": "lbl_reward"
+                    },
+                    "compId": 741
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 392.5,
+                        "x": 715,
+                        "texture": "resources/gameover/icon_gem.png",
+                        "name": "icon_gem"
+                    },
+                    "compId": 743
+                },
+                {
+                    "type": "Sprite",
+                    "props": {
+                        "y": 392.5,
+                        "x": 837,
+                        "texture": "resources/gameover/icon_gold.png",
+                        "name": "icon_gold"
+                    },
+                    "compId": 746
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 482,
+                        "x": 376,
+                        "stateNum": 1,
+                        "skin": "resources/gameover/btn_addstar.png",
+                        "name": "btn_addstar",
+                        "labelSize": 25
+                    },
+                    "compId": 721,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 45,
+                                "x": 38,
+                                "skin": "resources/game/icon_video.png",
+                                "name": "icon",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5
+                            },
+                            "compId": 759
+                        }
+                    ]
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 482,
+                        "x": 656,
+                        "width": 224,
+                        "stateNum": 1,
+                        "skin": "resources/gameover/btn_continue.png",
+                        "name": "btn_continue",
+                        "labelSize": 25,
+                        "height": 90
+                    },
+                    "compId": 756
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 482,
+                        "x": 656,
+                        "width": 224,
+                        "stateNum": 1,
+                        "skin": "resources/gameover/btn_share_video.png",
+                        "name": "btn_share_video",
+                        "labelSize": 25,
+                        "height": 90
+                    },
+                    "compId": 757,
+                    "child": [
+                        {
+                            "type": "Sprite",
+                            "props": {
+                                "y": -30,
+                                "x": 175,
+                                "texture": "resources/gameover/reward_tips.png",
+                                "name": "tips"
+                            },
+                            "compId": 758
+                        }
+                    ]
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 272,
+                        "x": 337,
+                        "skin": "resources/gameover/duan/01.png",
+                        "name": "duan_icon",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 753
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 420,
+                        "x": 257,
+                        "visible":false,
+                        "skin": "resources/gameover/duan/1.png",
+                        "name": "duan_label"
+                    },
+                    "compId": 754
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 307,
+                        "x": 694,
+                        "width": 106,
+                        "skin": "resources/gameover/duan/1.png",
+                        "name": "next_duan_label",
+                        "visible":false,
+                        "height": 29
+                    },
+                    "compId": 755
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 228,
+                        "x": 656,
+                        "width": 135,
+                        "text": "第1名",
+                        "name": "label_rank",
+                        "height": 25,
+                        "fontSize": 25,
+                        "color": "#FFFFFF"
+                    },
+                    "compId": 751
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 228,
+                        "x": 826,
+                        "width": 136,
+                        "text": "",
+                        "visible":false,
+                        "name": "label_add_star",
+                        "height": 25,
+                        "fontSize": 25,
+                        "color": "#FFFFFF"
+                    },
+                    "compId": 752
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 392.5,
+                        "x": 752,
+                        "width": 59,
+                        "text": "label",
+                        "name": "label_gem",
+                        "height": 25,
+                        "fontSize": 25,
+                        "color": "#FFFFFF"
+                    },
+                    "compId": 744
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 392.5,
+                        "x": 870,
+                        "width": 59,
+                        "text": "label",
+                        "name": "label_gold",
+                        "height": 25,
+                        "fontSize": 25,
+                        "color": "#FFFFFF"
+                    },
+                    "compId": 747
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 307,
+                        "x": 914,
+                        "width": 59,
+                        "text": "label",
+                        "name": "label_next_gem",
+                        "visible":false,
+                        "height": 25,
+                        "fontSize": 25,
+                        "color": "#FFFFFF"
+                    },
+                    "compId": 750
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 517,
+                        "x": 986,
+                        "width": 120,
+                        "skin": "",
+                        "presetID": 1,
+                        "name": "AdSprite",
+                        "height": 120,
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 760,
+                    "child": [
+                        {
+                            "type": "Script",
+                            "props": {
+                                "type": 59,
+                                "presetID": 2,
+                                "runtime": "tcwad/AdSprite.ts"
+                            },
+                            "compId": 761
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "Script",
+            "props": {
+                "tipsAddStar": "@node:739",
+                "starLabel": "@node:752",
+                "rewardGoldLabel": "@node:747",
+                "rewardGemLabel": "@node:744",
+                "rankLabel": "@node:751",
+                "nextRewardLabel": "@node:750",
+                "nextDuanNameLabel": "@node:755",
+                "iconSelected": "@node:740",
+                "duanNameLabel": "@node:754",
+                "duanIcon": "@node:753",
+                "btnShareVideo": "@node:757",
+                "btnContinue": "@node:756",
+                "btnBackHome": "@node:721",
+                "btnAddStar": "@node:721",
+                "addStarLabel": "@node:752",
+                "runtime": "game/GameOver.ts"
+            },
+            "compId": 722
+        }
+    ],
+    "loadList": [
+        "resources/common/bg.png",
+        "resources/common/watermark.png",
+        "resources/gameover/bg.png",
+        "resources/gameover/title_over.png",
+        "resources/gameover/star_empty.png",
+        "resources/gameover/rank_bg.png",
+        "resources/gameover/reward_bg.png",
+        "resources/gameover/lbl_next_duan.png",
+        "resources/gameover/lbl_next_reward.png",
+        "resources/gameover/icon_gem.png",
+        "resources/gameover/lbl_reward.png",
+        "resources/gameover/icon_gold.png",
+        "resources/gameover/btn_addstar.png",
+        "resources/game/icon_video.png",
+        "resources/gameover/btn_continue.png",
+        "resources/gameover/btn_share_video.png",
+        "resources/gameover/reward_tips.png",
+        "resources/gameover/duan/01.png",
+        "resources/gameover/duan/1.png"
+    ],
+    "loadList3D": []
+}
